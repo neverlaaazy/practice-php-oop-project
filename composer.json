@@ -1,0 +1,14 @@
+{
+    "name": "unity/practice-php-oop-project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Sergey 4what"
+        }
+    ],
+    "require": {}
+}
