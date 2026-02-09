@@ -1,0 +1,16 @@
+.supplie{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 220px;
+    min-height: 120px;
+    font-weight: bold;
+    background-color: rgb(250, 217, 157);
+    border: 2px solid black;
+}
+.items{
+    display: grid;
+    grid-template-columns: repeat(3, 220px);
+    gap: 3%;
+}
